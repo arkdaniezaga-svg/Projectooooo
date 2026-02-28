@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mark Daniel M. Conzaga | Personal Website</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @keyframes moveBg {
+      0% { background-position: left; }
+      50% { background-position: right; }
+      100% { background-position: left; }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes moveName {
+      from { transform: translateY(0px); }
+      to { transform: translateY(-10px); }
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a1a, #3b0a0a);
+    }
+
+    .name-mask {
+      font-size: 3rem;
+      font-weight: 900;
+      background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+      background-size: 100%;
+      background-position: center;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: moveBg 8s ease-in-out infinite;
+    }
+
+    .animated-name {
+      animation: moveName 2s infinite alternate;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(5px);
+    }
+  </style>
+</head>
+
+<body class="text-white text-center font-sans">
+
+  <!-- HERO SECTION -->
+  <section class="min-h-screen flex flex-col justify-center items-center px-6 py-10">
+    <!-- PROFILE IMAGE -->
+    <img 
+      src="photo.jpeg"
+      alt="Profile"
+      class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-white shadow-lg mb-6"
+    >
+
+    <h1 class="name-mask mb-2">Mark Daniel M.</h1>
+    <div class="name animated-name text-xl md:text-2xl mb-6">Conzaga</div>
+
+    <p class="max-w-xl text-gray-300 text-lg mb-4">
+      1st year college | BSCoE
+    </p>
+  </section>
+
+  <!-- MAIN CONTENT SECTION -->
+  <section class="py-10 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold mb-8 border-b-2 border-white pb-2 inline-block">Explore My Profile</h2>
+
+    <!-- BUTTONS -->
+    <div class="flex justify-center gap-4 mb-10 flex-wrap">
+      <button onclick="showSection('basic')" class="px-6 py-3 bg-blue-500/80 text-white rounded-lg hover:bg-blue-600/80 transition">
+        Basic Info
+      </button>
+      <button onclick="showSection('details')" class="px-6 py-3 bg-green-500/80 text-white rounded-lg hover:bg-green-600/80 transition">
+        Personal Details
+      </button>
+      <button onclick="showSection('hobbies')" class="px-6 py-3 bg-purple-500/80 text-white rounded-lg hover:bg-purple-600/80 transition">
+        Hobbies & Talents
+      </button>
+      <button onclick="showSection('family')" class="px-6 py-3 bg-amber-500/80 text-white rounded-lg hover:bg-amber-600/80 transition">
+        Family & More
+      </button>
+      <button onclick="showSection('location')" class="px-6 py-3 bg-teal-500/80 text-white rounded-lg hover:bg-teal-600/80 transition">
+        Location
+      </button>
+    </div>
+
+    <!-- BASIC INFORMATION -->
+    <div id="basic" class="card max-w-xl mx-auto p-6 rounded-xl shadow-lg mb-6">
+      <h3 class="text-xl font-bold mb-4 border-b border-white/30 pb-2">Basic Information</h3>
+      <ul class="text-left space-y-2">
+        <li><b>Age:</b> 17</li>
+        <li><b>Address:</b> BLCK 16 LOT PCUP-RPG VILLE, BRGY SAN JOSE ANTIPOLO CITY, RIZAL</li>
+        <li><b>Birthday:</b> January 7, 2008</li>
+        <li><b>Birth Place:</b> Kalayaan C, Batasan Hills, Quezon City</li>
+        <li><b>Motto:</b> "Be positive"</li>
+      </ul>
+    </div>
+
+    <!-- PERSONAL DETAILS -->
+    <div id="details" class="hidden card max-w-xl mx-auto p-6 rounded-xl shadow-lg mb-6">
+      <h3 class="text-xl font-bold mb-4 border-b border-white/30 pb-2">Personal Details</h3>
+      <ul class="text-left space-y-2">
+        <li><b>Name:</b> Mark Daniel M. Conzaga</li>
+        <li><b>Course:</b> Bachelor of Science in Computer Engineering</li>
+        <li><b>Interest:</b> Cats</li>
+        <li><b>Dream Course:</b> BSCoE</li>
+        <li><b>Reason for Course:</b> To have "Engr." as a title before my name (first in my family) and based on relatives' suggestions.</li>
+      </ul>
+    </div>
+
+    <!-- HOBBIES & TALENTS -->
+    <div id="hobbies" class="hidden card max-w-xl mx-auto p-6 rounded-xl shadow-lg mb-6">
+      <h3 class="text-xl font-bold mb-4 border-b border-white/30 pb-2">Hobbies & Talent</h3>
+      <div class="text-left">
+        <h4 class="font-semibold mb-2">Hobbies:</h4>
+        <ul class="list-disc list-inside space-y-1">
+          <li>Coding and designing websites</li>
+          <li>Playing online games</li>
+          <li>Watching tech videos</li>
+          <li>Listening to music</li>
+          <li>Skipping</li>
+          <li>Playing with cats</li>
+        </ul>
+        <h4 class="font-semibold mt-4 mb-2">Talent:</h4>
+        <p>Wala... nakatago 😅</p>
+      </div>
+    </div>
+
+    <!-- FAMILY & MORE -->
+    <div id="family" class="hidden card max-w-xl mx-auto p-6 rounded-xl shadow-lg mb-6">
+      <h3 class="text-xl font-bold mb-4 border-b border-white/30 pb-2">Family & Other Info</h3>
+      <div class="text-left">
+        <h4 class="font-semibold mb-2">Parents:</h4>
+        <ul class="list-inside space-y-1">
+          <li><b>Name:</b> Norma M. Conzaga</li>
+          <li><b>Work:</b> Sarisari store owner</li>
+        </ul>
+        <h4 class="font-semibold mt-4 mb-2">Crush:</h4>
+        <p>sya basta tao 😆</p>
+      </div>
+    </div>
+
+    <!-- LOCATION -->
+    <div id="location" class="hidden card max-w-3xl mx-auto p-6 rounded-xl shadow-lg mb-6">
+      <h3 class="text-xl font-bold mb-4 border-b border-white/30 pb-2">My Location</h3>
+      <div class="w-full h-64 rounded-xl overflow-hidden">
+        <iframe
+          class="w-full h-full"
+          frameborder="0"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.123456789012!2d121.XXXXX!3d14.XXXXX!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b0xxxxxxxxxxx%3A0xxxxxxxxxxxxxxxx!2sAntipolo%2C%201870%20Rizal%2C%20Philippines!5e0!3m2!1sen!2sph!4v1700000000000"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 text-center text-gray-400 text-sm border-t border-white/20 mt-10">
+    © 2026 Mark Daniel M. Conzaga — Personal Website
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    function showSection(sectionId) {
+      // Hide all sections
+      document.getElementById('basic').classList.add('hidden');
+      document.getElementById('details').classList.add('hidden');
+      document.getElementById('hobbies').classList.add('hidden');
+      document.getElementById('family').classList.add('hidden');
+      document.getElementById('location').classList.add('hidden');
+
+      // Show selected section
+      document.getElementById(sectionId).classList.remove('hidden');
+    }
+
+    // Show basic info by default on load
+    window.onload = function() {
+      showSection('basic');
+    }
+  </script>
+
+</body>
+</html>
